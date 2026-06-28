@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TAIMS Security System | أنظمة أمنية وتيار خفيف</title>
+    <!-- Tailwind CSS cdn -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Cairo -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Cairo', sans-serif;
+            background-color: #0b132b;
+            color: #f4f5f6;
+            scroll-behavior: smooth;
+        }
+        .text-gradient {
+            background: linear-gradient(135deg, #4ea8de, #56cfe1);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #00b4d8, #0077b6);
+            transition: all 0.3s ease;
+        }
+        .btn-gradient:hover {
+            background: linear-gradient(135deg, #0077b6, #03045e);
+            box-shadow: 0 0 15px rgba(0, 180, 216, 0.5);
+        }
+        .card-blur {
+            background: rgba(28, 37, 65, 0.7);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.05);
+            transition: all 0.3s ease;
+        }
+        .card-blur:hover {
+            border-color: rgba(78, 168, 222, 0.4);
+            transform: translateY(-5px);
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden pt-20">
+
+    <!-- Header / Nav -->
+    <header class="fixed top-0 left-0 right-0 z-50 card-blur border-b border-gray-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- Logo TAIMS -->
+            <div class="flex items-center space-x-reverse space-x-3 shrink-0">
+                <div class="w-10 h-10 bg-cyan-500 rounded-lg flex items-center justify-center shadow-lg shadow-cyan-500/30">
+                    <i class="fas fa-shield-alt text-xl text-[#0b132b]"></i>
+                </div>
+                <span class="text-xl sm:text-2xl font-extrabold tracking-wider text-white">TAIMS<span class="text-cyan-400 font-normal text-xs block -mt-1 tracking-normal">SECURITY SYSTEM</span></span>
+            </div>
+            
+            <!-- Desktop Nav -->
+            <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold">
+                <a href="#home" class="text-cyan-400 transition">الرئيسية</a>
+                <a href="#services" class="hover:text-cyan-400 transition">خدماتنا</a>
+                <a href="#why-us" class="hover:text-cyan-400 transition">لماذا نحن؟</a>
+                <a href="#brands" class="hover:text-cyan-400 transition">شركاء النجاح</a>
+                <a href="#contact" class="hover:text-cyan-400 transition">تواصل معنا</a>
+            </nav>
+
+            <!-- Action Button & Mobile Toggle -->
+            <div class="flex items-center gap-4">
+                <a href="#contact" class="hidden sm:inline-block btn-gradient text-white px-5 py-2.5 rounded-lg text-sm font-bold shadow-md">
+                    اطلب معاينة مجانية
+                </a>
+                <button id="menu-btn" class="lg:hidden text-white text-2xl focus:outline-none p-2">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Dropdown Menu -->
+        <div id="mobile-menu" class="hidden lg:hidden bg-[#0b132b]/95 border-b border-gray-800 absolute w-full left-0 px-6 py-4 space-y-4 shadow-xl">
+            <a href="#home" class="block text-cyan-400 font-semibold text-sm">الرئيسية</a>
+            <a href="#services" class="block text-gray-300 hover:text-cyan-400 font-semibold text-sm">خدماتنا</a>
+            <a href="#why-us" class="block text-gray-300 hover:text-cyan-400 font-semibold text-sm">لماذا نحن؟</a>
+            <a href="#brands" class="block text-gray-300 hover:text-cyan-400 font-semibold text-sm">شركاء النجاح</a>
+            <a href="#contact" class="block text-gray-300 hover:text-cyan-400 font-semibold text-sm">تواصل معنا</a>
+            <a href="#contact" class="block btn-gradient text-white text-center py-2.5 rounded-lg text-sm font-bold sm:hidden">
+                اطلب معاينة مجانية
+            </a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative py-12 md:py-24 flex items-center justify-center overflow-hidden scroll-mt-20">
+        <div class="absolute inset-0 bg-[url('https://images.unsplash.com/photo-1557597774-9d273605dfa9?auto=format&fit=crop&w=1920&q=80')] bg-cover bg-center opacity-5"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center z-10 relative">
+            
+            <!-- Text Content -->
+            <div class="text-right mt-6">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 text-xs font-semibold mb-6">
+                    <i class="fas fa-map-marker-alt"></i> التجمع الخامس، القاهرة الجديدة
+                </span>
+                <h1 class="text-3xl sm:text-5xl font-black text-white leading-tight mb-6">
+                    نؤمّن منشأتك بأحدث تكنولوجيا <br>
+                    <span class="text-gradient">الأنظمة الأمنية والتيار الخفيف</span>
+                </h1>
+                <p class="text-gray-400 text-sm sm:text-base leading-relaxed mb-8">
+                    في تيمز (TAIMS)، نقدم حلولاً هندسية متكاملة لتصميم، توريد، وتركيب شبكات المراقبة الذكية، أنظمة التحكم في الدخول، والبنية التحتية المتطورة للشركات والمشروعات الكبرى والفيلات.
+                </p>
+                <div class="flex flex-col sm:flex-row gap-4">
+                    <a href="#services" class="btn-gradient text-white px-8 py-3.5 rounded-xl font-bold shadow-lg flex items-center justify-center gap-2 text-sm">
+                        تصفح خدماتنا <i class="fas fa-arrow-left text-sm"></i>
+                    </a>
+                    <a href="#contact" class="bg-gray-800 hover:bg-gray-700 text-white border border-gray-700 px-8 py-3.5 rounded-xl font-bold transition flex items-center justify-center gap-2 text-sm">
+                        تواصل مع مهندس مختص
+                    </a>
+                </div>
+            </div>
+
+            <!-- تصاميم الأجهزة مستوحاة بالكامل من ملف الصورة المرفق 1000489447_2.jpg -->
+            <div class="relative flex justify-center items-center p-4">
+                <div class="absolute w-80 h-80 bg-cyan-500/10 rounded-full blur-3xl -z-10"></div>
+                
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 500" class="w-full h-auto max-w-lg md:max-w-xl filter drop-shadow-[0_15px_30px_rgba(0,180,216,0.2)]">
+                    
+                    <!-- مجموعة الكاميرات العلوية (الأقواس العلوية الخلفية والأمامية) -->
+                    <!-- كاميرا Bullet أقصى اليسار الخلفية -->
+                    <g transform="translate(60, 110) scale(0.65) rotate(-10)">
+                        <ellipse cx="60" cy="60" rx="45" ry="35" fill="#1c2541" stroke="#334155" stroke-width="2"/>
+                        <rect x="40" y="45" width="90" height="50" rx="8" fill="#f4f5f6" stroke="#cbd5e1" stroke-width="2"/>
+                        <path d="M130,45 L150,35 L150,105 L130,95 Z" fill="#0b132b"/>
+                        <circle cx="140" cy="70" r="12" fill="#111"/>
+                    </g>
+                    
+                    <!-- كاميرا Dome يسار الوسط -->
+                    <g transform="translate(180, 80) scale(0.75)">
+                        <path d="M30,70 Q30,10 90,10 Q150,10 150,70 Z" fill="#f4f5f6" stroke="#cbd5e1" stroke-width="3"/>
+                        <path d="M40,70 Q40,130 90,130 Q140,70 140,70 Z" fill="#0b132b" opacity="0.85"/>
+                        <circle cx="90" cy="85" r="16" fill="#111"/>
+                        <circle cx="94" cy="81" r="4" fill="#fff" opacity="0.8"/>
+                    </g>
+
+                    <!-- الكاميرا الكبيرة الرئيسية في المنتصف (Hikvision Dome الـمُميزة) -->
+                    <g transform="translate(260, 20)">
+                        <!-- القاعدة الدائرية العلوية الجدارية -->
+                        <path d="M10,80 C10,25 170,25 170,80 Z" fill="#f4f5f6" stroke="#ffffff" stroke-width="3"/>
+                        <rect x="0" y="75" width="180" height="20" rx="5" fill="#e2e8f0"/>
+                        <!-- العدسة الكروية السفلية الداكنة -->
+                        <path d="M25,95 C25,185 155,185 155,95 Z" fill="#0b132b" stroke="#4ea8de" stroke-width="4"/>
+                        <!-- هيكل الكاميرا الداخلي والمصفوفة الليد والعدسة المركزية -->
+                        <circle cx="90" cy="135" r="35" fill="#111827" stroke="#1f2937" stroke-width="2"/>
+                        <circle cx="90" cy="135" r="18" fill="#000" stroke="#ff0055" stroke-width="1.5"/>
+                        <circle cx="85" cy="130" r="5" fill="#fff" opacity="0.7"/>
+                        <!-- نقاط ليد الأشعة تحت الحمراء الصغيرة حول العدسة -->
+                        <circle cx="90" cy="110" r="2" fill="#ff0000" opacity="0.6"/>
+                        <circle cx="110" cy="120" r="2" fill="#ff0000" opacity="0.6"/>
+                        <circle cx="115" cy="135" r="2" fill="#ff0000" opacity="0.6"/>
+                        <circle cx="70" cy="120" r="2" fill="#ff0000" opacity="0.6"/>
+                        <circle cx="65" cy="135" r="2" fill="#ff0000" opacity="0.6"/>
+                    </g>
+
+                    <!-- كاميرا Bullet يمين الوسط طويلة الأجل -->
+                    <g transform="translate(460, 80) scale(0.85) rotate(10)">
+                        <rect x="20" y="40" width="130" height="55" rx="10" fill="#f4f5f6" stroke="#cbd5e1" stroke-width="3"/>
+                        <path d="M20,40 L0,30 L0,105 L20,95 Z" fill="#0b132b"/>
+                        <circle cx="8" cy="67" r="14" fill="#111"/>
+                        <path d="M110,95 L130,130 L90,130 Z" fill="#e2e8f0"/>
+                    </g>
+
+                    <!-- كاميرا Bullet أقصى اليمين الخلفية ذات المظلة السوداء -->
+                    <g transform="translate(580, 110) scale(0.65) rotate(15)">
+                        <rect x="10" y="40" width="120" height="60" rx="5" fill="#f4f5f6"/>
+                        <path d="M10,40 L-15,35 L-15,110 L10,100 Z" fill="#1c2541"/>
+                        <circle cx="-5" cy="72" r="15" fill="#000"/>
+                    </g>
+
+                    <!-- شعار البراند النصي بستايل يطابق الصورة الحقيقية وبألوان الهوية -->
+                    <text x="350" y="275" text-anchor="middle" fill="#ef4444" font-family="'Cairo', sans-serif" font-weight="900" font-size="38" font-style="italic" letter-spacing="1">HIKVISION</text>
+                    <text x="350" y="305" text-anchor="middle" fill="#56cfe1" font-family="'Cairo', sans-serif" font-weight="700" font-size="12" letter-spacing="4">AUTHORIZED INTEGRATOR</text>
+
+                    <!-- المجموعة السفلية (أجهزة الـ NVR والكاميرات المكتبية والـ Dome الحديثة) -->
+                    <!-- جهاز الـ NVR / DVR الاحترافي على اليسار -->
+                    <g transform="translate(50, 340)">
+                        <rect x="0" y="20" width="220" height="70" rx="8" fill="#e2e8f0" stroke="#ffffff" stroke-width="2"/>
+                        <rect x="0" y="75" width="220" height="15" rx="2" fill="#cbd5e1"/>
+                        <!-- واجهة وتفاصيل المسجل -->
+                        <circle cx="25" cy="45" r="8" fill="#475569"/>
+                        <line x1="50" y1="40" x2="100" y2="40" stroke="#94a3b8" stroke-width="3"/>
+                        <line x1="50" y1="52" x2="130" y2="52" stroke="#94a3b8" stroke-width="3"/>
+                        <!-- لمبات بيان ذكية مضيئة -->
+                        <circle cx="190" cy="45" r="3" fill="#22c55e"/>
+                        <circle cx="200" cy="45" r="3" fill="#3b82f6"/>
+                    </g>
+
+                    <!-- كاميرا كاشفة داخلية صغيرة مربعة بجانب الـ NVR -->
+                    <g transform="translate(290, 320) scale(0.8)">
+                        <rect x="10" y="30" width="70" height="80" rx="12" fill="#f4f5f6" stroke="#cbd5e1" stroke-width="2"/>
+                        <circle cx="45" cy="60" r="18" fill="#0b132b"/>
+                        <circle cx="45" cy="60" r="6" fill="#111"/>
+                        <circle cx="45" cy="95" r="8" fill="#475569"/>
+                        <path d="M25,110 L15,140 L75,140 L65,110 Z" fill="#e2e8f0"/>
+                    </g>
+
+                    <!-- كاميرا كروية متحركة PTZ بالمنتصف -->
+                    <g transform="translate(380, 335) scale(0.85)">
+                        <ellipse cx="45" cy="90" rx="35" ry="15" fill="#cbd5e1"/>
+                        <circle cx="45" cy="50" r="35" fill="#f4f5f6" stroke="#ffffff" stroke-width="2"/>
+                        <circle cx="45" cy="50" r="20" fill="#0b132b"/>
+                        <circle cx="41" cy="46" r="5" fill="#fff" opacity="0.7"/>
+                        <path d="M30,100 L15,130 L75,130 L60,100 Z" fill="#e2e8f0"/>
+                    </g>
+
+                    <!-- كاميرا مـكتبية ذكية الوجة يمين الوسط -->
+                    <g transform="translate(480, 320) scale(0.8)">
+                        <rect x="10" y="20" width="70" height="90" rx="35" fill="#f4f5f6" stroke="#ffffff" stroke-width="2"/>
+                        <circle cx="45" cy="55" r="22" fill="#0b132b"/>
+                        <circle cx="45" cy="55" r="6" fill="#00b4d8"/>
+                        <rect x="42" y="110" width="6" height="30" fill="#cbd5e1"/>
+                        <ellipse cx="45" cy="140" rx="25" ry="8" fill="#e2e8f0"/>
+                    </g>
+
+                    <!-- كاميرا Dome مسطحة أقصى اليمين -->
+                    <g transform="translate(580, 345) scale(0.8)">
+                        <path d="M0,50 Q0,0 50,0 Q100,0 100,50 Z" fill="#f4f5f6" stroke="#cbd5e1" stroke-width="2"/>
+                        <circle cx="50" cy="35" r="15" fill="#0b132b"/>
+                        <circle cx="47" cy="31" r="4" fill="#fff" opacity="0.8"/>
+                    </g>
+
+                </svg>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="relative z-10 px-4 max-w-6xl mx-auto">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 bg-[#1c2541]/80 backdrop-blur-md p-6 md:p-8 rounded-2xl border border-gray-800 shadow-xl text-center">
+            <div class="p-4 border-b md:border-b-0 md:border-l border-gray-700/50">
+                <div class="text-3xl md:text-4xl font-extrabold text-cyan-400 mb-2">+50</div>
+                <div class="text-gray-400 text-xs md:text-sm font-medium">مشروع متكامل تم تسليمه بنجاح</div>
+            </div>
+            <div class="p-4 border-b md:border-b-0 md:border-l border-gray-700/50">
+                <div class="text-3xl md:text-4xl font-extrabold text-cyan-400 mb-2">+30</div>
+                <div class="text-gray-400 text-xs md:text-sm font-medium">شركة وفيلا تحت حمايتنا وأنظمتنا</div>
+            </div>
+            <div class="p-4">
+                <div class="text-3xl md:text-4xl font-extrabold text-cyan-400 mb-2">24/7</div>
+                <div class="text-gray-400 text-xs md:text-sm font-medium">دعم فني واستجابة طارئة للمشاريع</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 scroll-mt-20">
+        <div class="text-center mb-16">
+            <h2 class="text-2xl sm:text-4xl font-extrabold text-white mb-4">حلولنا وأنظمتنا المتكاملة</h2>
+            <p class="text-gray-400 max-w-2xl mx-auto text-xs sm:text-base px-2">نوفر أحدث التكنولوجيات العالمية المعتمدة في قطاع الـ Low Current والأمن الذكي.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Card 1 -->
+            <div class="card-blur p-6 rounded-2xl flex flex-col justify-between min-h-[280px]">
+                <div>
+                    <div class="w-12 h-12 bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 rounded-xl flex items-center justify-center text-xl mb-4 shadow-inner">
+                        <i class="fas fa-video"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2">أنظمة المراقبة (CCTV)</h3>
+                    <p class="text-gray-400 text-xs sm:text-sm leading-relaxed mb-4">توريد وتركيب كاميرات المراقبة الشبكية (IP) وحلول التخزين الذكي وغرف المتابعة المركزية بدقة فائقة.</p>
+                </div>
+                <a href="#contact" class="text-cyan-400 text-xs font-semibold flex items-center gap-2 hover:underline">طلب النظام <i class="fas fa-chevron-left text-[10px]"></i></a>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="card-blur p-6 rounded-2xl flex flex-col justify-between min-h-[280px]">
+                <div>
+                    <div class="w-12 h-12 bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 rounded-xl flex items-center justify-center text-xl mb-4 shadow-inner">
+                        <i class="fas fa-fingerprint"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2">التحكم بالدخول والـ Access</h3>
+                    <p class="text-gray-400 text-xs sm:text-sm leading-relaxed mb-4">أجهزة الحضور والانصراف ببصمة الوجه، الأقفال الذكية، البوابات الأمنية، والتحكم بالصلاحيات للموظفين.</p>
+                </div>
+                <a href="#contact" class="text-cyan-400 text-xs font-semibold flex items-center gap-2 hover:underline">طلب النظام <i class="fas fa-chevron-left text-[10px]"></i></a>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="card-blur p-6 rounded-2xl flex flex-col justify-between min-h-[280px]">
+                <div>
+                    <div class="w-12 h-12 bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 rounded-xl flex items-center justify-center text-xl mb-4 shadow-inner">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2">الشبكات والبنية التحتية</h3>
+                    <p class="text-gray-400 text-xs sm:text-sm leading-relaxed mb-4">تأسيس وربط شبكات البيانات والـ Racks وتمديد كابلات الفايبر وتجهيز سويتشات الـ PoE بكفاءة واستقرار تام.</p>
+                </div>
+                <a href="#contact" class="text-cyan-400 text-xs font-semibold flex items-center gap-2 hover:underline">طلب النظام <i class="fas fa-chevron-left text-[10px]"></i></a>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="card-blur p-6 rounded-2xl flex flex-col justify-between min-h-[280px]">
+                <div>
+                    <div class="w-12 h-12 bg-cyan-500/10 border border-cyan-500/20 text-cyan-400 rounded-xl flex items-center justify-center text-xl mb-4 shadow-inner">
+                        <i class="fas fa-volume-up"></i>
+                    </div>
+                    <h3 class="text-lg sm:text-xl font-bold text-white mb-2">الأنظمة الصوتية والإنذار</h3>
+                    <p class="text-gray-400 text-xs sm:text-sm leading-relaxed mb-4">أنظمة الصوت العام (Public Address) للمباني والمحلات التجارية، بالإضافة لشبكات إنذار السرقة والاقتحام.</p>
+                </div>
+                <a href="#contact" class="text-cyan-400 text-xs font-semibold flex items-center gap-2 hover:underline">طلب النظام <i class="fas fa-chevron-left text-[10px]"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Us Section -->
+    <section id="why-us" class="py-20 bg-[#1c2541]/30 border-y border-gray-800 scroll-mt-20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <span class="text-cyan-400 text-xs font-bold uppercase tracking-widest block mb-3">معايير الجودة في هندسة الأمن</span>
+                <h2 class="text-2xl sm:text-4xl font-extrabold text-white mb-6 leading-tight">لماذا يعتمد أصحاب الأعمال على شركة TAIMS؟</h2>
+                <p class="text-gray-400 text-sm sm:text-base mb-8 leading-relaxed">
+                    نحن لا نقوم بمجرد تركيب أجهزة، بل نبتكر تصميماً هندسياً مخصصاً لكل منشأة يضمن تغطية أمنية وثباتاً للشبكات بنسبة 100% مع تقليل التكلفة الإجمالية للمشروع.
+                </p>
+                
+                <div class="space-y-5">
+                    <div class="flex items-start gap-4">
+                        <div class="w-6 h-6 rounded-full bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-xs mt-1 shrink-0">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-base">معاينة فنية دقيقة مجانية</h4>
+                            <p class="text-gray-400 text-xs sm:text-sm mt-1">فريق من المهندسين لرفع المقاسات وتحديد نقاط الضعف في المبنى قبل البدء.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-6 h-6 rounded-full bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-xs mt-1 shrink-0">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-base">براندات عالمية معتمدة</h4>
+                            <p class="text-gray-400 text-xs sm:text-sm mt-1">نعتمد بالكامل على وكلاء وماركات موثوقة (Hikvision, Dahua, Cisco, ZKTeco).</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <div class="w-6 h-6 rounded-full bg-cyan-500/20 text-cyan-400 flex items-center justify-center text-xs mt-1 shrink-0">
+                            <i class="fas fa-check"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-white font-bold text-base">التزام صارم بجداول التسليم</h4>
+                            <p class="text-gray-400 text-xs sm:text-sm mt-1">نحترم وقت عملائنا ونسلم المشاريع في المواعيد المحددة بالمواصفات المطلوبة.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- صورة كابينة سيرفرات والـ Rack مدمجة كودياً كـ SVG احترافي ومطابق لشكل البنية التحتية المتكاملة -->
+            <div class="relative mt-6 lg:mt-0 flex justify-center items-center">
+                <div class="absolute -inset-1 bg-gradient-to-r from-cyan-500 to-blue-600 rounded-2xl blur opacity-20"></div>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 400" class="w-full h-auto max-w-sm rounded-2xl border border-gray-700">
+                    <rect width="100%" height="100%" fill="#1c2541"/>
+                    <rect x="60" y="20" width="380" height="360" fill="#0b132b" stroke="#4ea8de" stroke-width="4" rx="8"/>
+                    
+                    <!-- الرفوف والأجهزة داخل الـ Rack -->
+                    <g fill="#1c2541" stroke="#334155" stroke-width="1">
+                        <rect x="80" y="50" width="340" height="45" rx="4"/>
+                        <rect x="80" y="110" width="340" height="45" rx="4"/>
+                        <rect x="80" y="170" width="340" height="45" rx="4"/>
+                        <rect x="80" y="230" width="340" height="45" rx="4"/>
+                        <rect x="80" y="290" width="340" height="45" rx="4"/>
+                    </g>
+                    
+                    <!-- لمبات البيان والمنشورات الشبكية لـ PoE Switch و الـ NVR -->
+                    <g fill="#56cfe1">
+                        <circle cx="100" cy="72" r="3"/> <circle cx="112" cy="72" r="3"/>
+                        <circle cx="100" cy="132" r="3"/> <circle cx="112" cy="132" r="3"/>
+                        <circle cx="100" cy="192" r="3"/> <circle cx="112" cy="192" r="3"/>
+                    </g>
+                    
+                    <!-- منافذ الكابلات (البورتات) باللون الأزرق المضيء -->
+                    <g fill="#00b4d8">
+                        <rect x="140" y="68" width="10" height="10" rx="1"/> <rect x="155" y="68" width="10" height="10" rx="1"/>
+                        <rect x="170" y="68" width="10" height="10" rx="1"/> <rect x="185" y="68" width="10" height="10" rx="1"/>
+                        <rect x="200" y="68" width="10" height="10" rx="1"/> <rect x="215" y="68" width="10" height="10" rx="1"/>
+                        <rect x="140" y="128" width="10" height="10" rx="1"/> <rect x="155" y="128" width="10" height="10" rx="1"/>
+                        <rect x="170" y="128" width="10" height="10" rx="1"/> <rect x="185" y="128" width="10" height="10" rx="1"/>
+                    </g>
+
+                    <!-- مؤشرات الحالة الخضراء (Status LEDs) -->
+                    <g fill="#70e000">
+                        <circle cx="400" cy="72" r="4"/>
+                        <circle cx="400" cy="132" r="4"/>
+                        <circle cx="400" cy="192" r="4"/>
+                        <circle cx="400" cy="252" r="4"/>
+                        <circle cx="400" cy="312" r="4"/>
+                    </g>
+                </svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brands Section -->
+    <section id="brands" class="py-16 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center scroll-mt-20">
+        <h3 class="text-gray-400 uppercase tracking-widest text-xs font-bold mb-8">البراندات التي نثق بها ونعتمد عليها</h3>
+        <div class="flex flex-wrap justify-center items-center gap-6 sm:gap-12 opacity-50 grayscale hover:grayscale-0 transition duration-500">
+            <span class="text-lg sm:text-xl font-bold tracking-wider text-white">HIKVISION</span>
+            <span class="text-lg sm:text-xl font-bold tracking-wider text-white">DAHUA</span>
+            <span class="text-lg sm:text-xl font-bold tracking-wider text-white">CISCO</span>
+            <span class="text-lg sm:text-xl font-bold tracking-wider text-white">ZKTECO</span>
+            <span class="text-lg sm:text-xl font-bold tracking-wider text-white">ARUBA</span>
+        </div>
+    </section>
+
+    <!-- Contact & Map Section -->
+    <section id="contact" class="py-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 border-t border-gray-800 scroll-mt-20">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <!-- Contact Form Card -->
+            <div class="bg-[#1c2541]/40 border border-gray-800 p-6 sm:p-8 rounded-2xl backdrop-blur-md">
+                <h3 class="text-xl sm:text-2xl font-bold text-white mb-2">اطلب معاينة لمشروعك الآن</h3>
+                <p class="text-gray-400 text-xs sm:text-sm mb-6">سجل بياناتك وسيقوم النظام بتوجيهك لإرسال الطلب مباشرة لمهندسينا عبر واتساب.</p>
+                
+                <form id="whatsappForm" class="space-y-4">
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 mb-2">الاسم بالكامل</label>
+                        <input type="text" id="clientName" required class="w-full bg-[#0b132b]/80 border border-gray-700 rounded-xl px-4 py-3 text-white text-sm focus:border-cyan-500 focus:outline-none" placeholder="الاسم الثنائي أو الثلاثي">
+                    </div>
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                        <div>
+                            <label class="block text-xs font-bold text-gray-400 mb-2">رقم الهاتف</label>
+                            <input type="tel" id="clientPhone" required class="w-full bg-[#0b132b]/80 border border-gray-700 rounded-xl px-4 py-3 text-white text-sm focus:border-cyan-500 focus:outline-none" placeholder="01xxxxxxxxx">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-bold text-gray-400 mb-2">نوع المنشأة</label>
+                            <select id="buildingType" class="w-full bg-[#0b132b]/80 border border-gray-700 rounded-xl px-4 py-3 text-white text-sm focus:border-cyan-500 focus:outline-none">
+                                <option class="bg-[#0b132b]">شركة / مكتب إداري</option>
+                                <option class="bg-[#0b132b]">فيلا / سكن خاص</option>
+                                <option class="bg-[#0b132b]">مصنع / مخزن</option>
+                                <option class="bg-[#0b132b]">محل تجاري</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div>
+                        <label class="block text-xs font-bold text-gray-400 mb-2">تفاصيل الطلب أو المشروع (اختياري)</label>
+                        <textarea rows="3" id="projectDetails" class="w-full bg-[#0b132b]/80 border border-gray-700 rounded-xl px-4 py-3 text-white text-sm focus:border-cyan-500 focus:outline-none" placeholder="مثال: تركيب شبكة كاميرات IP لفيلا مع السيستم الصوتي..."></textarea>
+                    </div>
+                    <button type="submit" class="w-full btn-gradient text-white font-bold py-3.5 rounded-xl shadow-lg mt-2 text-sm sm:text-base flex items-center justify-center gap-2">
+                        <i class="fab fa-whatsapp text-lg"></i> إرسال الطلب عبر واتساب فوراً
+                    </button>
+                </form>
+            </div>
+
+            <!-- Location info & Info -->
+            <div class="flex flex-col justify-between space-y-6">
+                <div>
+                    <h3 class="text-xl sm:text-2xl font-bold text-white mb-4">مقر الشركة بالتجمع الخامس</h3>
+                    <p class="text-gray-400 text-xs sm:text-sm leading-relaxed mb-6">
+                        شرفنا بزيارة مقر الشركة لمناقشة مخططات مشروعك والاطلاع على أحدث الأجهزة في غرف العرض الخاصة بنا.
+                    </p>
+                    <div class="space-y-4 text-xs sm:text-sm">
+                        <div class="flex items-center gap-3 text-gray-300">
+                            <i class="fas fa-map-marker-alt text-cyan-400 w-5 text-base"></i>
+                            <span>ميجا مول (Mega Mall)، قطعة رقم 355، شارع التسعين الشمالي، التجمع الخامس</span>
+                        </div>
+                        <div class="flex items-center gap-3 text-gray-300">
+                            <i class="fas fa-envelope text-cyan-400 w-5 text-base"></i>
+                            <span>taimsfortrading@gmail.com</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map Box -->
+                <div class="bg-[#1c2541]/40 border border-gray-800 rounded-2xl h-60 overflow-hidden relative flex items-center justify-center mt-4">
+                    <div class="absolute inset-0 opacity-10 bg-[url('data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'100\' height=\'100\' viewBox=\'0 0 100 100\'%3E%3Cg stroke=\'%23ffffff\' stroke-width=\'0.5\' fill=\'none\'%3E%3Crect width=\'100\' height=\'100\'/%3E%3Cpath d=\'M0,50 H100 M50,0 V100\'/%3E%3C/g%3E%3C/svg%3E')]"></div>
+                    <div class="z-10 text-center p-4 backdrop-blur-sm bg-[#0b132b]/60 rounded-xl border border-white/5">
+                        <i class="fas fa-map-marked-alt text-4xl text-cyan-400 mb-3 block"></i>
+                        <span class="text-white text-xs font-bold block mb-2">شارع التسعين الشمالي - ميجا مول</span>
+                        <a href="https://maps.google.com/?q=Mega+Mall+North+90th+Street+New+Cairo" target="_blank" class="text-cyan-400 text-xs underline hover:text-cyan-300">فتح عبر خرائط Google</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-[#060b19] border-t border-gray-900 py-8 text-center text-xs text-gray-500">
+        <div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>© 2026 TAIMS Security System. جميع الحقوق محفوظة.</p>
+            <div class="flex gap-4 text-sm text-gray-400">
+                <a href="https://www.facebook.com/share/1EQqwdtSTC/" target="_blank" class="hover:text-cyan-400"><i class="fab fa-facebook"></i></a>
+                <a href="https://www.instagram.com/taims_securitysystem?igsh=NmNrN3A4YXZwdWY3" target="_blank" class="hover:text-cyan-400"><i class="fab fa-instagram"></i></a>
+                <a href="https://wa.me/201002929676" target="_blank" class="hover:text-cyan-400"><i class="fab fa-whatsapp"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Logic Scripts -->
+    <script>
+        // Mobile Menu Toggle Logic
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            const icon = menuBtn.querySelector('i');
+            icon.className = mobileMenu.classList.contains('hidden') ? 'fas fa-bars' : 'fas fa-times';
+        });
+
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                menuBtn.querySelector('i').className = 'fas fa-bars';
+            });
+        });
+
+        // WhatsApp API Integration Logic
+        document.getElementById('whatsappForm').addEventListener('submit', function(event) {
+            event.preventDefault();
+            const name = document.getElementById('clientName').value;
+            const phone = document.getElementById('clientPhone').value;
+            const building = document.getElementById('buildingType').value;
+            const details = document.getElementById('projectDetails').value || "لا توجد تفاصيل إضافية";
+
+            const myWhatsAppNumber = "201002929676"; 
+            const messageText = `🚨 *طلب معاينة جديد من الموقع الإلكتروني* 🚨%0A%0A👤 *اسم العميل:* ${encodeURIComponent(name)}%0A📞 *رقم الهاتف:* ${encodeURIComponent(phone)}%0A🏢 *نوع المنشأة:* ${encodeURIComponent(building)}%0A📝 *تفاصيل الطلب:* ${encodeURIComponent(details)}`;
+
+            window.open(`https://api.whatsapp.com/send?phone=${myWhatsAppNumber}&text=${messageText}`, '_blank');
+        });
+    </script>
+</body>
+</html>
